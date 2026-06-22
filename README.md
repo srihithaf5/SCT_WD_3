@@ -111,3 +111,4 @@ The Hard difficulty mode uses the **Minimax Algorithm**, which evaluates all pos
 
 This makes the AI unbeatable and ensures optimal gameplay.
 
+<img width="1883" height="1472" alt="image" src="https://github.com/user-attachments/assets/329da696-4d69-4dc1-9137-1438a673f297" />
