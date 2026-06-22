@@ -113,3 +113,4 @@ This makes the AI unbeatable and ensures optimal gameplay.
 
 <img width="1883" height="1472" alt="image" src="https://github.com/user-attachments/assets/329da696-4d69-4dc1-9137-1438a673f297" />
 <img width="1855" height="957" alt="image" src="https://github.com/user-attachments/assets/e43bb8ad-261c-4a4b-a3bc-82cc530c9606" />
+<img width="1883" height="957" alt="image" src="https://github.com/user-attachments/assets/7d7b88ac-442a-4685-8c8c-b3c7c650f863" />
