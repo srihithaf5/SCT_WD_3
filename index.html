@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tic Tac Toe Ultimate</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <div class="top-bar">
+
+            <h1>🎮 Tic Tac Toe Ultimate</h1>
+
+            <button id="themeBtn" class="theme-btn">
+                🌙 Theme
+            </button>
+
+        </div>
+
+        <!-- Mode Selection -->
+        <div class="settings-card">
+
+            <div class="setting-group">
+                <label>Game Mode</label>
+
+                <select id="gameMode">
+                    <option value="computer">Vs Computer</option>
+                    <option value="player">2 Players</option>
+                </select>
+            </div>
+
+            <div class="setting-group">
+                <label>Difficulty</label>
+
+                <select id="difficulty">
+                    <option value="easy">Easy</option>
+                    <option value="medium">Medium</option>
+                    <option value="hard" selected>Hard (Unbeatable)</option>
+                </select>
+            </div>
+
+        </div>
+
+        <!-- Scoreboard -->
+        <div class="scoreboard">
+
+            <div class="score-card">
+                <h3>❌ X Wins</h3>
+                <span id="xScore">0</span>
+            </div>
+
+            <div class="score-card">
+                <h3>🤝 Draws</h3>
+                <span id="drawScore">0</span>
+            </div>
+
+            <div class="score-card">
+                <h3>⭕ O Wins</h3>
+                <span id="oScore">0</span>
+            </div>
+
+        </div>
+
+        <!-- Statistics -->
+        <div class="stats-container">
+
+            <div class="stat-box">
+                <h4>Total Games</h4>
+                <span id="totalGames">0</span>
+            </div>
+
+            <div class="stat-box">
+                <h4>Win Rate</h4>
+                <span id="winRate">0%</span>
+            </div>
+
+        </div>
+
+        <!-- Status -->
+        <div id="status" class="status">
+            Player X's Turn
+        </div>
+
+        <!-- Board -->
+        <div class="board" id="board">
+
+            <div class="cell" data-index="0"></div>
+            <div class="cell" data-index="1"></div>
+            <div class="cell" data-index="2"></div>
+
+            <div class="cell" data-index="3"></div>
+            <div class="cell" data-index="4"></div>
+            <div class="cell" data-index="5"></div>
+
+            <div class="cell" data-index="6"></div>
+            <div class="cell" data-index="7"></div>
+            <div class="cell" data-index="8"></div>
+
+        </div>
+
+        <!-- Controls -->
+        <div class="controls">
+
+            <button id="restartBtn" class="btn restart-btn">
+                🔄 Restart
+            </button>
+
+            <button id="resetScoreBtn" class="btn reset-btn">
+                🗑 Reset Scores
+            </button>
+
+        </div>
+
+        <!-- Move History -->
+        <div class="history-card">
+
+            <h2>📜 Move History</h2>
+
+            <ul id="historyList">
+                <li>Game Started</li>
+            </ul>
+
+        </div>
+
+    </div>
+
+    <!-- Sounds -->
+    <audio id="clickSound">
+        <source src="https://www.soundjay.com/buttons/sounds/button-09.mp3" type="audio/mpeg">
+    </audio>
+
+    <audio id="winSound">
+        <source src="https://www.soundjay.com/human/sounds/applause-8.mp3" type="audio/mpeg">
+    </audio>
+
+    <audio id="drawSound">
+        <source src="https://www.soundjay.com/button/sounds/button-10.mp3" type="audio/mpeg">
+    </audio>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
